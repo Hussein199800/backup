@@ -3,7 +3,7 @@
   <rect width="1200" height="320" fill="url(#bg)"/><circle cx="1080" cy="30" r="180" fill="#6ee7b7" opacity="0.16"/><circle cx="80" cy="320" r="150" fill="#ffffff" opacity="0.08"/>
   <text x="90" y="205" font-size="120" text-anchor="middle">📦</text>
   <text x="230" y="128" font-family="'Segoe UI', Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">نسخ احتياطي تلقائي</text>
-  <text x="232" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#e0f2fe">من GitHub إلى Google Drive وتيليجرام</text>
+  <text direction="rtl" text-anchor="end" x="232" y="182" font-family="'Segoe UI', Arial, sans-serif" font-size="29" fill="#e0f2fe">من GitHub إلى Google Drive وتيليجرام</text>
   <rect x="232" y="215" width="380" height="42" rx="21" fill="#6ee7b7"/>
   <text x="422" y="244" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="600" fill="#10203f" text-anchor="middle">حماية مستودعاتك وملفاتك</text>
   <text x="1140" y="292" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.75" text-anchor="end">Hussein Taweel</text>
